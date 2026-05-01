@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI Research Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mini Perplexity 🧠</h1>
+            <p>Your Agentic AI Research Assistant</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="queryInput" placeholder="Ask anything (e.g., What are top AI Chrome extensions released this month?)" />
+                <button id="submitBtn">Research</button>
+            </div>
+
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Agent is thinking...</p>
+            </div>
+
+            <div class="results-container">
+                <div class="logs-section" id="logsSection">
+                    <h2>Agent Logs</h2>
+                    <div id="logsContainer" class="logs-container">
+                        <!-- Logs will be appended here -->
+                    </div>
+                </div>
+
+                <div class="answer-section hidden" id="answerSection">
+                    <h2>Final Answer</h2>
+                    <div id="finalAnswer" class="final-answer">
+                        <!-- Final answer goes here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
